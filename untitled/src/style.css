@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui;
+  background: #f06d06;
+  color: white;
+  text-align: center;
+}
+html {
+  scroll-behavior: smooth;
+}
+#home {
+  background-image: linear-gradient(to right, #1e3a8a, #2563eb);
+}
+#articles .card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+#articles .card:hover {
+  transform: translateY(-5px);
+}
